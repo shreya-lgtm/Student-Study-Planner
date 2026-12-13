@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f1ff;
+  padding: 20px;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+header {
+  text-align: center;
+  background-color: #7564d8;
+  color: white;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+header p {
+  margin-top: 10px;
+}
+
+.welcome {
+  background-color: #eeeaff;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+section h2 {
+  margin-bottom: 15px;
+}
+
+.goals {
+  margin-top: 25px;
+}
+
+.goals ul {
+  list-style: none;
+}
+
+.goals li {
+  padding: 10px;
+  background-color: #f7f5ff;
+  margin-bottom: 8px;
+  border-radius: 6px;
+}
+
+input {
+  margin-right: 10px;
+}
+
+.schedule {
+  margin-top: 25px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: #f7f5ff;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.task span {
+  color: #7564d8;
+  font-weight: bold;
+}
+
+.motivation {
+  background-color: #e9f8ef;
+  padding: 20px;
+  margin-top: 25px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  margin-top: 25px;
+  color: gray;
+  font-size: 14px;
+}
+
+@media (max-width: 500px) {
+  body {
+    padding: 10px;
+  }
+
+  .container {
+    padding: 15px;
+  }
+}
+h1::before {
+    content: "📚 ";
+}
+
+.welcome h2::before {
+    content: "👋 ";
+}
+
+.goals h2::before {
+    content: "🎯 ";
+}
+
+.schedule h2::before {
+    content: "🕒 ";
+}
+
+.motivation h2::before {
+    content: "✨ ";
+}
